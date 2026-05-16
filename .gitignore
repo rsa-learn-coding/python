@@ -1,3 +1,15 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+env/
+ENV/
+venv.bak/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
